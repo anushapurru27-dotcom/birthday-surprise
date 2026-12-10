@@ -7,15 +7,15 @@ export const content = {
   name: "  ",
 
   // Your name shown at the end (optional, set "" to hide)
-  from: "Your Love 🫂",
+  from: "From Your Love 🫂",
 
   // Song file: put your mp3 in the /public folder and match the name here
   song: "/birthdaysong.mp3",
 
   // ---------- Slide 1: Birthday ----------
   birthday: {
-    title: "Happy Birthday \n Sarpanch bro! 💙",
-    subtitle: "Today the world celebrates the day you were born",
+    title: "Happy Birthday \n Sarpanch bro! ",
+    subtitle: "Today the world celebrates the day you were born 🤗",
     message:
       "May this year bring you laughter that hurts your cheeks, peace that fills your heart, and every dream you've been quietly carrying.",
   },
@@ -52,6 +52,6 @@ export const content = {
   { src: "/photos/photos6.jpg", caption: "Another great memory" },
 ],
     closing:
-      "Thank you for every memory. Here's to making a thousand more.",
+      "Thank you for every memory 💚. Here's to making a thousand more 😎",
   },
 };
