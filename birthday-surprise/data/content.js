@@ -14,7 +14,7 @@ export const content = {
 
   // ---------- Slide 1: Birthday ----------
   birthday: {
-    title: "Happy Birthday \n Sarpanch bro! 🎉",
+    title: "Happy Birthday \n Sarpanch bro! 💙",
     subtitle: "Today the world celebrates the day you were born",
     message:
       "May this year bring you laughter that hurts your cheeks, peace that fills your heart, and every dream you've been quietly carrying.",
@@ -22,7 +22,7 @@ export const content = {
 
   // ---------- Slide 2: Career (emotional) ----------
   career: {
-    title: "About Your Journey",
+    title: "My Dear 😇",
     // Each line appears one after another. Lines with accent: true are highlighted.
    lines: [
   { text: "From our college days till today, you've been my safest place. 🖤" },
